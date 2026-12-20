@@ -1,0 +1,134 @@
+MIUICalendar 1.0.2 (3) · 2026-12-20
+Xcode 27.3 (27C47) · iPhoneOS SDK 27.3 · iOS Simulator 26.5
+iPhone 17 Pro · 浅色 · UI 回归
+Test Case '-[CalendarUITests.CalendarTests testCardGestures]' passed (17.288 seconds).
+Test Case '-[CalendarUITests.CalendarTests testDailyPictures]' passed (20.006 seconds).
+Test Case '-[CalendarUITests.CalendarTests testDeniedCalendar]' passed (28.147 seconds).
+Test Case '-[CalendarUITests.CalendarTests testEditors]' passed (21.840 seconds).
+Test Case '-[CalendarUITests.CalendarTests testEightDays]' passed (19.753 seconds).
+Test Case '-[CalendarUITests.CalendarTests testNewTools]' passed (43.346 seconds).
+Test Case '-[CalendarUITests.CalendarTests testPersistence]' passed (32.188 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRibbon]' passed (15.354 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRoutes]' passed (33.371 seconds).
+Test Case '-[CalendarUITests.CalendarTests testTabsAndGestures]' passed (24.167 seconds).
+Test Case '-[CalendarUITests.CalendarTests testTools]' passed (23.005 seconds).
+Test Case '-[CalendarUITests.CalendarTests testVerticalFold]' passed (19.729 seconds).
+	 Executed 12 tests, with 0 failures (0 unexpected) in 298.193 (298.208) seconds
+
+iPhone SE 3 · 浅色 · 交互专项
+Test Case '-[CalendarUITests.CalendarTests testCardGestures]' passed (17.678 seconds).
+Test Case '-[CalendarUITests.CalendarTests testDailyPictures]' passed (19.687 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRibbon]' passed (15.540 seconds).
+Test Case '-[CalendarUITests.CalendarTests testVerticalFold]' passed (20.871 seconds).
+	 Executed 4 tests, with 0 failures (0 unexpected) in 73.776 (73.780) seconds
+
+iPhone SE 3 · 深色 · 统一跨月高度后复测
+Test Case '-[CalendarUITests.CalendarTests testCardGestures]' passed (18.015 seconds).
+Test Case '-[CalendarUITests.CalendarTests testDailyPictures]' passed (19.280 seconds).
+Test Case '-[CalendarUITests.CalendarTests testDifferentMonthLengths]' passed (16.133 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRibbon]' passed (14.866 seconds).
+Test Case '-[CalendarUITests.CalendarTests testTabsAndGestures]' passed (22.449 seconds).
+Test Case '-[CalendarUITests.CalendarTests testVerticalFold]' passed (19.430 seconds).
+	 Executed 6 tests, with 0 failures (0 unexpected) in 110.174 (110.177) seconds
+
+iPhone 17 Pro · 专项 CADisplayLink (Debug, 60 Hz request)
+fold: 4 gestures, 194 intervals, 60.02 callbacks/s, median 16.67ms, p95 17.18ms, max 18.94ms, >25ms 0
+grid: 4 gestures, 235 intervals, 59.76 callbacks/s, median 16.67ms, p95 17.26ms, max 33.58ms, >25ms 1
+iPhone SE 3 · 最终布局 CADisplayLink (Debug, 60 Hz request)
+fold: 7 gestures, 373 intervals, 60.03 callbacks/s, median 16.66ms, p95 17.12ms, max 19.65ms, >25ms 0
+grid: 10 gestures, 480 intervals, 59.90 callbacks/s, median 16.67ms, p95 17.13ms, max 33.19ms, >25ms 1
+
+Lunar wheel coverage: 2475 months, 73049 days
+Passed 54 assertions
+iPhoneOS Release
+Payload/MIUICalendar.app/MIUICalendar:
+Load command 11
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+ platform IOS
+    minos 17.0
+      sdk 27.3
+   ntools 1
+     tool LD
+  version 27200.0
+Payload/MIUICalendar.app/MIUICalendar: code object is not signed at all
+Payload/MIUICalendar.app/PlugIns/CalendarWidget.appex/CalendarWidget:
+Load command 11
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+ platform IOS
+    minos 17.0
+      sdk 27.3
+   ntools 1
+     tool LD
+  version 27200.0
+Payload/MIUICalendar.app/PlugIns/CalendarWidget.appex/CalendarWidget: code object is not signed at all
+No errors detected in compressed data of Calendar.ipa.
+No errors detected in compressed data of Standalone.ipa.
+e7c97f8132377e51bb752b3be916a4b028c9707119b42d6b70cd4a90aa7c5261  IPA/MIUICalendar-1.0.2-unsigned.ipa
+a3740a8dd8de8a42a57221141823c9b686493a081f4ea3b0d468b59cdbfcbf98  IPA/MIUICalendar-1.0.2-standalone-unsigned.ipa
+IPA/MIUICalendar-1.0.2-standalone-unsigned.ipa: OK
+IPA/MIUICalendar-1.0.2-unsigned.ipa: OK
+
+=== 1.0.3 build 4 / 2026-12-20 ===
+Lunar wheel coverage: 2475 months, 73049 days
+Passed 80 assertions
+iPhone17Pro
+Test Case '-[CalendarUITests.CalendarTests testDeniedCalendar]' passed (27.868 seconds).
+    t =    17.86s Added attachment named 'FestivalOn'
+    t =    19.00s Added attachment named 'FestivalBanner'
+Test Case '-[CalendarUITests.CalendarTests testFestivalPreferences]' passed (37.655 seconds).
+Festival refresh 12月20日 11:36 已更新全部 6 项
+    t =    16.78s Added attachment named 'FestivalRefresh'
+Test Case '-[CalendarUITests.CalendarTests testFestivalRefresh]' passed (28.824 seconds).
+Test Case '-[CalendarUITests.CalendarTests testPersistence]' passed (40.042 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRoutes]' passed (39.397 seconds).
+Test Case '-[CalendarUITests.CalendarTests testTools]' passed (27.192 seconds).
+** TEST SUCCEEDED **
+iPhone17Pro-Tap
+    t =    23.69s Added attachment named 'FestivalOn'
+    t =    24.88s Added attachment named 'FestivalBanner'
+    t =    24.88s Tap Any (First Match)
+Test Case '-[CalendarUITests.CalendarTests testFestivalPreferences]' passed (50.875 seconds).
+** TEST SUCCEEDED **
+SE-Authorized
+    t =    18.20s Added attachment named 'FestivalOn'
+    t =    19.29s Added attachment named 'FestivalBanner'
+Test Case '-[CalendarUITests.CalendarTests testFestivalPreferences]' passed (35.796 seconds).
+** TEST SUCCEEDED **
+SE-Denied
+    t =    39.59s Added attachment named 'FestivalDenied'
+Test Case '-[CalendarUITests.CalendarTests testFestivalPreferences]' passed (59.866 seconds).
+** TEST SUCCEEDED **
+ platform IOS
+    minos 17.0
+Payload/MIUICalendar.app/MIUICalendar: code object is not signed at all
+ platform IOS
+    minos 17.0
+Payload/MIUICalendar.app/PlugIns/CalendarWidget.appex/CalendarWidget: code object is not signed at all
+No errors detected in compressed data of Calendar.ipa.
+No errors detected in compressed data of Standalone.ipa.
+ec5feeb763472c5913f85bae88eb65c82b98688252b3168901a38226a5896cda  IPA/MIUICalendar-1.0.3-unsigned.ipa
+98d69be47bd38d798799a449355fdc312b24df93ff1002e91a7870c328e79ad5  IPA/MIUICalendar-1.0.3-standalone-unsigned.ipa
+IPA/MIUICalendar-1.0.3-standalone-unsigned.ipa: OK
+IPA/MIUICalendar-1.0.3-unsigned.ipa: OK
+
+=== 1.0.3 build 4 / Widget-only packaging ===
+Verified single output, CalendarWidget executable, ZIP integrity and SHA-256.
+583321d75176fbf07709b7f109b211153c5d6db4d95fc1e38578cf1c5b6a1d8b  IPA/MIUICalendar-1.0.3-unsigned.ipa
+
+=== 1.0.4 build 5 / Home Screen date icons ===
+Lunar wheel coverage: 2475 months, 73049 days
+Passed 86 assertions
+Test Case '-[CalendarUITests.CalendarTests testDesktopIcon]' passed (24.210 seconds).
+Test Case '-[CalendarUITests.CalendarTests testRoutes]' passed (33.518 seconds).
+** TEST SUCCEEDED **
+    minos 17.0
+Payload/MIUICalendar.app/MIUICalendar: code object is not signed at all
+    minos 17.0
+Payload/MIUICalendar.app/PlugIns/CalendarWidget.appex/CalendarWidget: code object is not signed at all
+日期图标校验通过，默认 DateW0D20，共 217 种组合
+No errors detected in compressed data of Calendar.ipa.
+No errors detected in Calendar.ipa for the 1 file tested.
+IPA/MIUICalendar-1.0.4-unsigned.ipa: OK
+1a74dc20eb286ab7fd2f9ee8845e0f86fc8724da2a4c4b96820709c70e0b753d  IPA/MIUICalendar-1.0.4-unsigned.ipa
